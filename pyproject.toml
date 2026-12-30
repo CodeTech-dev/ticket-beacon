@@ -1,0 +1,31 @@
+[project]
+name = "ticketbeacon"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Agbadaola Gideon", email = "131505190+CodeTech-dev@users.noreply.github.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.170.6",
+    "pydantic>=2.14.4",
+    "uvicorn[standard]>=0.58.0",
+]
+
+[project.scripts]
+ticketbeacon = "ticketbeacon:main"
+
+[build-system]
+requires = ["uv_build>=0.13.17,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+train = [
+    "joblib>=1.6.0",
+    "matplotlib>=3.11.2",
+    "numpy>=2.6.0",
+    "pandas>=3.1.2",
+    "scikit-learn>=1.10.0",
+    "seaborn>=0.13.2",
+]
