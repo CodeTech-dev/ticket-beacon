@@ -9,7 +9,10 @@ authors = [
 requires-python = ">=3.12"
 dependencies = [
     "fastapi>=0.170.6",
+    "numpy>=2.6.0",
+    "onnxruntime>=1.32.0",
     "pydantic>=2.14.4",
+    "torch>=2.16.0",
     "uvicorn[standard]>=0.58.0",
 ]
 
@@ -25,7 +28,20 @@ train = [
     "joblib>=1.6.0",
     "matplotlib>=3.11.2",
     "numpy>=2.6.0",
+    "onnx>=1.24.0",
+    "onnxscript>=0.7.2",
     "pandas>=3.1.2",
     "scikit-learn>=1.10.0",
     "seaborn>=0.13.2",
 ]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+
+[tool.uv]
+default-groups = ["train"]

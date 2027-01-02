@@ -1,0 +1,9 @@
+{
+  "selected_model": "PyTorch CNN",
+  "selected_target_auto_acc": 0.9,
+  "threshold": 0.59,
+  "coverage": 0.8739027448794761,
+  "review_rate": 0.12609725512052394,
+  "auto_accuracy": 0.9019451530612245,
+  "auto_weighted_f1": 0.902104992818362
+}
